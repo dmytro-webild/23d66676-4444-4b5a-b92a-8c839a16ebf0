@@ -146,7 +146,7 @@ export default function LandingPage() {
           content: "Complimentary high-speed Wi-Fi is available for all our guests.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg?_wi=2"
       mediaAnimation="slide-up"
       faqsAnimation="slide-up"
     />

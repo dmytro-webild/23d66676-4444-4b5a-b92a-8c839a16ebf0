@@ -103,7 +103,7 @@ export default function LandingPage() {
       title="A Sanctuary in Baku"
       description="Welcome to Rivoli Cafe & Terrace, where modern aesthetics meet traditional hospitality. Located at Kovkab Safaraliyeva St 28, we offer a cozy retreat for food lovers and friends alike."
       subdescription="Whether it's a quiet morning coffee or a vibrant evening terrace dinner, we promise an unforgettable culinary experience."
-      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg?_wi=1"
       mediaAnimation="slide-up"
       icon={Coffee}
     />

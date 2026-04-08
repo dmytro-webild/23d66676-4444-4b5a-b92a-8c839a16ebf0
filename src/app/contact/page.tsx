@@ -67,7 +67,7 @@ export default function LandingPage() {
       tag="Send a Message"
       title="Let's Stay in Touch"
       description="Fill out the form below and our team will get back to you regarding your inquiries, event bookings, or feedback."
-      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg?_wi=5"
       mediaAnimation="slide-up"
     />
   </div>
