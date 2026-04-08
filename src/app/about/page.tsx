@@ -54,7 +54,7 @@ export default function LandingPage() {
       title="More Than Just Food"
       description="Rivoli Cafe was founded on a simple premise: quality and community. We take pride in sourcing the freshest ingredients for our dishes and creating a warm, inviting space where every visitor feels like family."
       subdescription="Join us on our terrace, the perfect spot for catching up with friends, business meetings, or a solitary moment of reflection in Baku."
-      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg?_wi=3"
       mediaAnimation="slide-up"
       icon={Utensils}
     />
@@ -65,7 +65,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Our Journey in Numbers"
       description="We are proud of the growth and community we have built over the years."
-      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/street_1296-535.jpg?_wi=4"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
       metrics={[
